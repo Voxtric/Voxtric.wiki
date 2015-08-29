@@ -1,1 +1,1 @@
-f
+Welcome to the Voxtric wiki!
